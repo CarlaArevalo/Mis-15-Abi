@@ -203,4 +203,65 @@ iframe {
   border: 3px solid #800020;
   border-radius: 20px;
   box-shadow: 0 0 20px rgba(128, 0, 32, 0.2);
+
+}
+
+/* === 🌸 RESPONSIVE ADAPTACIÓN GENERAL === */
+@media (max-width: 768px) {
+
+  #contador #timer {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  #timer div {
+    min-width: 60px;
+    padding: 8px 12px;
+  }
+
+  #timer span {
+    font-size: 1.2em;
+  }
+
+  h1 {
+    font-size: 1.6em;
+  }
+
+  h2 {
+    font-size: 1.3em;
+  }
+
+  .decoracion img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .nombre-abi {
+    font-size: 40px;
+  }
+
+  .slides {
+    aspect-ratio: 1 / 1;
+    border-radius: 15px;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  nav a {
+    display: block;
+    width: 80%;
+    text-align: center;
+    margin: 5px 0;
+    padding: 10px;
+  }
+
+  section {
+    margin: 20px 0;
+    padding: 0 10px;
+  }
 }
