@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confirmar asistencia 💌</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Confirmá tu asistencia 💌</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="asistencia.html">Confirmar asistencia</a>
+    <a href="fotos.html">Subir fotos</a>
+  </nav>
+
+  <section id="asistencia">
+    <h2>¿Contamos con vos?</h2>
+    <form id="formAsistencia">
+      <input type="text" name="nombre" placeholder="Nombre" required>
+      <input type="text" name="apellido" placeholder="Apellido" required>
+      <select name="asistira" required>
+        <option value="">¿Asistirás?</option>
+        <option value="Sí">Sí</option>
+        <option value="No">No</option>
+      </select>
+      <button type="submit">Confirmar</button>
+    </form>
+    <p id="mensaje"></p>
+  </section>
+
+  <footer>
+    <p>💖 Gracias por confirmar 💖</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

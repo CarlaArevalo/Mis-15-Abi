@@ -1,0 +1,206 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to bottom right, #ffffff, #f9f9f9);
+  color: #333;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* ENCABEZADO */
+header {
+  background-color: #800020;
+  color: white;
+  padding: 25px 10px;
+  border-radius: 0 0 40px 40px;
+}
+
+h1 {
+  font-size: 2em;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+h2 {
+  color: #800020;
+}
+
+/* MENÚ */
+nav {
+  margin: 20px 0;
+  background-color: #f3f3f3;
+  padding: 12px;
+  border-radius: 20px;
+}
+
+nav a {
+  color: #800020;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #b30e3b;
+  text-decoration: underline;
+}
+
+/* SECCIONES */
+section {
+  margin: 40px 0;
+  padding: 0 20px;
+}
+
+/* CONTADOR */
+#contador #timer {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+#timer div {
+  background: white;
+  border-radius: 15px;
+  padding: 10px 20px;
+  box-shadow: 0 0 10px rgba(128, 0, 32, 0.2);
+  min-width: 70px;
+}
+
+#timer span {
+  color: #800020;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+/* === SLIDER === */
+#slider {
+  width: 85%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.slides {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #ddd;
+  border-radius: 20px;
+  overflow: hidden; /* evita que se desborde */
+  position: relative;
+}
+
+/* Todas las imágenes del slider */
+.slides img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 20px;
+  display: none; /* 👈 oculta todas las fotos por defecto */
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: #ddd;
+  transition: opacity 0.8s ease;
+  opacity: 0;
+}
+
+/* Solo la imagen activa se muestra */
+.slides img.active {
+  display: block;
+  opacity: 1;
+}
+
+/* FORMULARIO */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+input, select, button {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  width: 250px;
+}
+
+button {
+  background-color: #800020;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #b30e3b;
+}
+
+/* BOTÓN GENERAL */
+.boton {
+  background-color: #800020;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.boton:hover {
+  background-color: #b30e3b;
+}
+
+footer {
+  background-color: #800020;
+  color: white;
+  padding: 10px 0;
+  border-radius: 40px 40px 0 0;
+  margin-top: 40px;
+}
+
+/* Contenedor */
+.decoracion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 40px 0;
+}
+
+/* Nombre arriba de la foto */
+.nombre-abi {
+  font-family: "Great Vibes", cursive; /* fuente cursiva elegante */
+  font-size: 48px;
+  color: #800020; /* bordó */
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+
+/* Imagen circular */
+.decoracion img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #800020;
+  box-shadow: 0 0 20px rgba(128, 0, 32, 0.3);
+}
+
+.nombre-abi {
+  font-family: "Dancing Script", cursive;
+  font-size: 56px;
+  color: #800020;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+/*form*/
+iframe {
+  border: 3px solid #800020;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(128, 0, 32, 0.2);
+}
